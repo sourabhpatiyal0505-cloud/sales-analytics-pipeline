@@ -89,4 +89,3 @@ To demonstrate practical skills in Python programming, data engineering, ETL pip
 
 MSc Data Science
 
-GitHub: YOUR_GITHUB_PROFILE_URL
